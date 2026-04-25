@@ -1,0 +1,16 @@
+tx_hash,from_address,to_address,value_eth,gas_used,timestamp,status
+0xabc123,0xUserA,0xContractX,0.5,21000,2024-04-25 01:00:00,success
+0xabc124,0xUserB,0xContractX,1.2,21000,2024-04-25 01:01:00,success
+0xabc125,0xSuspect1,0xDrainer,50.0,150000,2024-04-25 01:02:00,success
+0xabc126,0xSuspect1,0xDrainer,45.0,150000,2024-04-25 01:02:30,success
+0xabc127,0xSuspect1,0xDrainer,38.0,150000,2024-04-25 01:03:00,success
+0xabc128,0xUserC,0xContractX,0.3,21000,2024-04-25 01:04:00,success
+0xabc129,0xFlashBot,0xContractX,1000.0,500000,2024-04-25 01:05:00,success
+0xabc130,0xFlashBot,0xContractX,1000.0,500000,2024-04-25 01:05:01,success
+0xabc131,0xFlashBot,0xContractX,1000.0,500000,2024-04-25 01:05:02,success
+0xabc132,0xUserD,0xContractY,2.1,21000,2024-04-25 01:06:00,success
+0xabc133,0xScammer,0xVictim,0.001,21000,2024-04-25 01:07:00,failed
+0xabc134,0xScammer,0xVictim2,0.001,21000,2024-04-25 01:07:05,failed
+0xabc135,0xScammer,0xVictim3,0.001,21000,2024-04-25 01:07:10,failed
+0xabc136,0xUserE,0xContractX,0.7,21000,2024-04-25 01:08:00,success
+0xabc137,0xSuspect2,0xMixer,99.9,75000,2024-04-25 01:09:00,success

@@ -1,0 +1,19 @@
+2024-04-25 01:23:11 WARNING sshd[1234]: Failed password for root from 192.168.1.105 port 22 ssh2
+2024-04-25 01:23:13 WARNING sshd[1234]: Failed password for root from 192.168.1.105 port 22 ssh2
+2024-04-25 01:23:15 WARNING sshd[1234]: Failed password for root from 192.168.1.105 port 22 ssh2
+2024-04-25 01:23:17 WARNING sshd[1234]: Failed password for root from 192.168.1.105 port 22 ssh2
+2024-04-25 01:23:19 WARNING sshd[1234]: Failed password for root from 192.168.1.105 port 22 ssh2
+2024-04-25 01:23:21 ERROR sshd[1234]: Failed password for root from 192.168.1.105 port 22 ssh2
+2024-04-25 01:23:45 CRITICAL kernel: possible SYN flood on port 80
+2024-04-25 02:11:03 INFO systemd: Started Session 45 of user admin
+2024-04-25 02:15:44 WARNING sudo: user www-data ran command as root: /bin/bash
+2024-04-25 02:16:01 ERROR auditd: file /etc/passwd was modified by PID 9921
+2024-04-25 02:16:45 CRITICAL auditd: unauthorized access to /etc/shadow attempted
+2024-04-25 03:00:01 INFO cron: (root) CMD (/usr/bin/backup.sh)
+2024-04-25 03:45:22 WARNING firewall: blocked outbound connection to 185.220.101.34 port 4444
+2024-04-25 03:45:23 WARNING firewall: blocked outbound connection to 185.220.101.34 port 4444
+2024-04-25 04:02:11 INFO nginx: 200 GET /index.html 0.002s
+2024-04-25 04:03:55 ERROR nginx: 404 GET /admin/config.php
+2024-04-25 04:03:56 ERROR nginx: 404 GET /wp-admin/setup-config.php
+2024-04-25 04:03:57 ERROR nginx: 404 GET /.env
+2024-04-25 04:03:58 ERROR nginx: 404 GET /config/database.yml
